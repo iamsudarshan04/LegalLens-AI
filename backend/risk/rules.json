@@ -1,0 +1,164 @@
+{
+  "indemnity": {
+    "acceptable": "Mutual indemnification between parties, limited to direct damages caused by their own negligence or breach.",
+    "risky": "One-sided indemnification requiring one party to cover all claims of the other, regardless of fault.",
+    "red_flags": [
+      "indemnify against any and all claims",
+      "unlimited indemnification",
+      "including third-party claims without limitation",
+      "sole and exclusive responsibility"
+    ],
+    "green_signals": [
+      "mutual indemnification",
+      "limited to direct damages",
+      "arising from own negligence",
+      "proportional liability"
+    ]
+  },
+  "liability": {
+    "acceptable": "Aggregate liability capped at fees paid in the prior 12 months. Consequential damages excluded.",
+    "risky": "No cap on liability, or cap so low it is commercially unreasonable. Consequential damages included.",
+    "red_flags": [
+      "no limitation on liability",
+      "unlimited liability",
+      "consequential damages not excluded",
+      "including lost profits",
+      "cap less than one month fees"
+    ],
+    "green_signals": [
+      "aggregate cap equal to fees paid",
+      "excludes consequential damages",
+      "excludes indirect damages",
+      "mutual liability cap"
+    ]
+  },
+  "termination": {
+    "acceptable": "Either party may terminate for material breach with 30-day written notice and a reasonable cure period.",
+    "risky": "Termination at will without notice, or unilateral right to terminate for convenience with no compensation.",
+    "red_flags": [
+      "terminate at any time without notice",
+      "at its sole discretion",
+      "no cure period",
+      "immediate termination",
+      "without cause"
+    ],
+    "green_signals": [
+      "30 days written notice",
+      "cure period of at least 15 days",
+      "material breach threshold",
+      "mutual right to terminate"
+    ]
+  },
+  "governing_law": {
+    "acceptable": "Governing law is a neutral or mutually agreed jurisdiction. Disputes resolved by mutual arbitration or local courts.",
+    "risky": "Governing law is in a jurisdiction inconvenient for one party, or mandatory arbitration waives important rights.",
+    "red_flags": [
+      "waiver of jury trial",
+      "arbitration is sole remedy",
+      "jurisdiction exclusively in vendor's home state",
+      "class action waiver"
+    ],
+    "green_signals": [
+      "mutually agreed jurisdiction",
+      "optional arbitration",
+      "right to seek injunctive relief preserved",
+      "neutral jurisdiction"
+    ]
+  },
+  "ip_ownership": {
+    "acceptable": "Client owns all deliverables and work product. Vendor retains pre-existing IP and grants a license to use it.",
+    "risky": "Vendor retains ownership of deliverables, or client receives only a revocable license to its own work.",
+    "red_flags": [
+      "vendor retains all intellectual property",
+      "license only — no assignment",
+      "revocable license",
+      "work product is vendor property"
+    ],
+    "green_signals": [
+      "client owns all deliverables",
+      "assignment of IP to client",
+      "vendor retains pre-existing IP",
+      "perpetual license to background IP"
+    ]
+  },
+  "data_protection": {
+    "acceptable": "Data processed only for the stated purpose, not shared with third parties without consent, GDPR/CCPA compliant with a DPA attached.",
+    "risky": "No data protection clause, no DPA, or data shared with third parties for secondary purposes.",
+    "red_flags": [
+      "may share data with third parties",
+      "no data processing agreement",
+      "transfer outside jurisdiction without safeguards",
+      "data used for product improvement without consent"
+    ],
+    "green_signals": [
+      "GDPR compliant",
+      "data processing agreement attached",
+      "no third-party sharing",
+      "data deleted on termination",
+      "encryption required"
+    ]
+  },
+  "payment": {
+    "acceptable": "Clear payment schedule, 30-day payment terms, reasonable late fees, and a dispute resolution mechanism before suspension.",
+    "risky": "Very short payment terms, high late fees, or right to suspend services without notice on late payment.",
+    "red_flags": [
+      "payment within 7 days",
+      "interest rate above 5% monthly",
+      "immediate suspension on late payment",
+      "no dispute period before suspension"
+    ],
+    "green_signals": [
+      "net 30 payment terms",
+      "late fee capped at legal maximum",
+      "30-day notice before suspension",
+      "good-faith dispute resolution"
+    ]
+  },
+  "warranty": {
+    "acceptable": "Vendor warrants that deliverables will conform to specifications for a reasonable warranty period (90+ days). Remedy is fix or replacement.",
+    "risky": "No warranty, or warranty disclaimed entirely, or remedy limited to refund only with no obligation to fix.",
+    "red_flags": [
+      "as is without warranty",
+      "all warranties disclaimed",
+      "no obligation to remedy defects",
+      "warranty period less than 30 days"
+    ],
+    "green_signals": [
+      "90-day warranty period",
+      "conforms to specifications",
+      "obligation to repair or replace",
+      "fitness for purpose warranted"
+    ]
+  },
+  "confidentiality": {
+    "acceptable": "Mutual NDA covering business information, with standard carve-outs for public knowledge, and a reasonable term (2-5 years).",
+    "risky": "One-sided confidentiality, no carve-outs, or perpetual term with no sunset.",
+    "red_flags": [
+      "perpetual confidentiality",
+      "no carve-out for publicly known information",
+      "one-sided obligation on client only",
+      "includes personal knowledge of employees"
+    ],
+    "green_signals": [
+      "mutual confidentiality",
+      "standard carve-outs included",
+      "2-5 year term",
+      "survives termination for 2 years"
+    ]
+  },
+  "other": {
+    "acceptable": "Standard commercial terms, mutual obligations, and reasonable notice periods.",
+    "risky": "One-sided or unusual terms that favour one party significantly.",
+    "red_flags": [
+      "at sole discretion",
+      "without notice",
+      "no recourse",
+      "final and binding without appeal"
+    ],
+    "green_signals": [
+      "mutual agreement required",
+      "reasonable notice",
+      "dispute resolution process"
+    ]
+  }
+}
